@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-container">
+        <h1>Temp Converter</h1>
+        
+        <div class="input-group">
+            <label for="tempInput">Enter Temperature</label>
+            <input type="text" id="tempInput" placeholder="e.g., 25" autocomplete="off">
+            <div class="error-message" id="errorMessage"></div>
+        </div>
+
+        <div class="input-group">
+            <label for="unitSelect">From Unit</label>
+            <select id="unitSelect">
+                <option value="C">Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+            </select>
+        </div>
+
+        <button class="convert-btn" id="convertBtn">Convert</button>
+
+        <div class="results-panel">
+            <div class="results-title">Converted Values</div>
+            
+            <div class="result-item">
+                <span class="result-label">Celsius</span>
+                <span class="result-value" id="resCelsius">-- °C</span>
+            </div>
+            
+            <div class="result-item">
+                <span class="result-label">Fahrenheit</span>
+                <span class="result-value" id="resFahrenheit">-- °F</span>
+            </div>
+            
+            <div class="result-item">
+                <span class="result-label">Kelvin</span>
+                <span class="result-value" id="resKelvin">-- K</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
